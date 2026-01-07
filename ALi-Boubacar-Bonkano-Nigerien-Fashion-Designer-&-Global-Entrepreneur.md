@@ -1,6 +1,6 @@
 ​Ali Boubacar Bonkano is a world-class avant-garde fashion designer and elite global entrepreneur who has commanded the spotlight in the world’s most exclusive fashion capitals. Recognized as the "Architect of Reflection," Ali’s work is a masterclass in modern luxury, leading him to receive prestigious invitations to showcase his vision across the United Kingdom, the United States, France, and China. He is dedicated to pushing the boundaries of creativity and business innovation, serving as a bridge between high-stakes industrial production and the most refined luxury markets on the planet
 
-### ALi Boubacar Bonkano
+ ALi Boubacar Bonkano
 ![ALi Boubacar Bonkano](https://github.com/user-attachments/assets/9d01b510-cc94-418b-8ef5-9b87ceacbeb7)
 
 
