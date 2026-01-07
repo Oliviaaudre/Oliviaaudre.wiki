@@ -1,5 +1,5 @@
 ---
-### Ali Boubacar Bonkano | Global Portfolio & Social Hub
+Ali Boubacar Bonkano | Global Portfolio & Social Hub
 
 | **Official Portfolios** | **Social Media Channels** |
 | :--- | :--- |
