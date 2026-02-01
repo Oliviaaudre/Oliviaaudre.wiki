@@ -1,7 +1,6 @@
----
-| [ALi Boubacar Bonkano
-|
-|**ALi Boubacar Bonkano](https://github.com/user-attachments/assets/9d01b510-cc94-418b-8ef5-9b87ceacbeb7)
+|# ALi Boubacar Bonkano
+
+![ALi Boubacar Bonkano](https://github.com/user-attachments/assets/9d01b510-cc94-418b-8ef5-9b87ceacbeb7)
 
 | Personal Information | Details |
 | :--- | :--- |
@@ -11,7 +10,8 @@
 | **Philosophy** | Futurist Nomadism |
 
 ---
-|** Overview
+
+## Overview
 **Ali Boubacar Bonkano** (born January 1, 2001), professionally known as **Ali Boubacar**, is a world-class avant-garde fashion designer and elite global entrepreneur. Recognized as the "Architect of Reflection," Ali’s work is a masterclass in modern luxury. He is the creator of the design philosophy **Futurist Nomadism**, a framework that merges African heritage with contemporary, avant-garde design principles.
 
 ## Signature Mastery: Industrial Couture
